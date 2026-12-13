@@ -1,0 +1,228 @@
+{
+  "cartridgeId": "cet4_writing_trans",
+  "name": "CET4 翻译话题词包与作文积木库",
+  "type": "writing",
+  "version": "1.0",
+  "translationTopics": [
+    {
+      "id": "topic_culture",
+      "topic": "culture",
+      "topicLabel": "中国传统文化",
+      "vocabPack": [
+        {
+          "cn": "非物质文化遗产",
+          "en": "intangible cultural heritage"
+        },
+        {
+          "cn": "传承与发扬",
+          "en": "pass down and carry forward"
+        },
+        {
+          "cn": "凝聚力/向心力",
+          "en": "social cohesion"
+        },
+        {
+          "cn": "焕发新生",
+          "en": "take on new vitality"
+        }
+      ],
+      "sourceCn": "中国传统节庆不仅承载着深厚的历史记忆，还通过丰富多彩的民俗活动增强了社区凝聚力，并在数字时代焕发出新的生机。",
+      "splitStrategy": "中式长句常把背景、手段、结果串在一起。拆成三步：1) 主句说明传统节庆承载历史记忆；2) 并列谓语说明民俗活动增强社区凝聚力；3) 补充说明在数字时代焕发新生机。",
+      "referenceEn": "Traditional Chinese festivals not only carry deep historical memory, but also strengthen community cohesion through colorful folk activities and take on new vitality in the digital age.",
+      "keyTerms": [
+        "traditional",
+        "festivals",
+        "historical",
+        "memory",
+        "community",
+        "cohesion",
+        "folk",
+        "activities",
+        "vitality",
+        "digital"
+      ]
+    },
+    {
+      "id": "topic_economy",
+      "topic": "economy",
+      "topicLabel": "经济发展",
+      "vocabPack": [
+        {
+          "cn": "内需/消费潜力",
+          "en": "domestic demand / consumption potential"
+        },
+        {
+          "cn": "产业升级",
+          "en": "industrial upgrading"
+        },
+        {
+          "cn": "营商环境",
+          "en": "business environment"
+        },
+        {
+          "cn": "高质量增长",
+          "en": "high-quality growth"
+        }
+      ],
+      "sourceCn": "随着营商环境持续优化，数字经济正推动传统产业升级，为经济高质量增长注入了强劲动力。",
+      "splitStrategy": "先用随着...（As / With...）交代前提条件，再把“数字经济推动产业升级”作主干动作，最后用分词或介词短语带出对高质量增长的推动作用。",
+      "referenceEn": "With the continuous improvement of the business environment, the digital economy is driving industrial upgrading and injecting strong momentum into high-quality growth.",
+      "keyTerms": [
+        "continuous",
+        "business",
+        "environment",
+        "digital",
+        "economy",
+        "industrial",
+        "upgrading",
+        "momentum",
+        "growth"
+      ]
+    },
+    {
+      "id": "topic_livelihood",
+      "topic": "livelihood",
+      "topicLabel": "社会民生",
+      "vocabPack": [
+        {
+          "cn": "普惠性/可及性",
+          "en": "accessibility / inclusive"
+        },
+        {
+          "cn": "终身学习",
+          "en": "lifelong learning"
+        },
+        {
+          "cn": "公共服务",
+          "en": "public services"
+        },
+        {
+          "cn": "获得感与幸福感",
+          "en": "sense of fulfillment and well-being"
+        }
+      ],
+      "sourceCn": "完善社区养老与托育等公共服务，有助于减轻家庭负担，让普通民众拥有更实在的获得感。",
+      "splitStrategy": "动名词短语“完善社区养老与托育等公共服务”作主语，谓语用 helps / contributes to，后面顺理成章接“减轻家庭负担”和“增强获得感”。",
+      "referenceEn": "Improving public services such as community elderly care and childcare helps ease family burdens and gives ordinary people a more tangible sense of fulfillment.",
+      "keyTerms": [
+        "improving",
+        "public",
+        "services",
+        "community",
+        "care",
+        "burdens",
+        "ordinary",
+        "people",
+        "fulfillment"
+      ]
+    },
+    {
+      "id": "topic_ecology",
+      "topic": "ecology",
+      "topicLabel": "生态科技",
+      "vocabPack": [
+        {
+          "cn": "绿色低碳转型",
+          "en": "green and low-carbon transition"
+        },
+        {
+          "cn": "可再生能源",
+          "en": "renewable energy"
+        },
+        {
+          "cn": "资源利用效率",
+          "en": "resource efficiency"
+        },
+        {
+          "cn": "可持续发展",
+          "en": "sustainable development"
+        }
+      ],
+      "sourceCn": "推广可再生能源和提高资源利用效率，是实现绿色低碳转型与可持续发展的关键路径。",
+      "splitStrategy": "把“推广可再生能源”和“提高资源利用效率”并列作主语（注意谓语用复数 are），后面直接点出它是“绿色低碳转型与可持续发展的关键路径”。",
+      "referenceEn": "Promoting renewable energy and improving resource efficiency are key pathways to achieving a green, low-carbon transition and sustainable development.",
+      "keyTerms": [
+        "promoting",
+        "renewable",
+        "energy",
+        "improving",
+        "resource",
+        "efficiency",
+        "green",
+        "transition",
+        "sustainable",
+        "development"
+      ]
+    }
+  ],
+  "writingBlocks": [
+    {
+      "genre": "argument",
+      "genreLabel": "议论文",
+      "promptTitle": "On the Importance of Hands-On Practice in College",
+      "promptHint": "结合大三/大学学习经历，说明动手实践对能力提升的作用及你的建议。",
+      "blocks": [
+        {
+          "slot": "开头亮观点",
+          "text": "In recent years, how to bridge classroom theory and real-world practice has drawn growing attention among college students. From my perspective, hands-on practice is indispensable for turning knowledge into real competence."
+        },
+        {
+          "slot": "论点一：加深理解",
+          "text": "To begin with, tackling concrete tasks forces us to test abstract concepts in realistic scenarios, which helps spot blind spots far earlier than passive reading."
+        },
+        {
+          "slot": "论点二：抗压与协作",
+          "text": "Moreover, working on real projects cultivates problem-solving resilience and teamwork, qualities that matter greatly when we step into internships and future careers."
+        },
+        {
+          "slot": "结尾给建议",
+          "text": "In conclusion, students should start with small, manageable projects every week and treat setbacks as feedback. Only through steady action can we build lasting capability."
+        }
+      ]
+    },
+    {
+      "genre": "chart",
+      "genreLabel": "图表/漫画",
+      "promptTitle": "Changes in Reading Habits Among Young Adults",
+      "promptHint": "描述数字阅读与纸质阅读的比例变化趋势，分析原因并总结启示。",
+      "blocks": [
+        {
+          "slot": "总览趋势",
+          "text": "As illustrated in the chart above, noticeable shifts have taken place in how young adults allocate time between digital reading and print reading over the past few years."
+        },
+        {
+          "slot": "细节对比",
+          "text": "Specifically, while mobile and online reading has expanded steadily due to convenience and instant access, print reading remains valued for deep focus and long-form comprehension."
+        },
+        {
+          "slot": "原因分析",
+          "text": "This trend mainly stems from changing media habits and the demand for flexible learning in busy schedules."
+        },
+        {
+          "slot": "总结升华",
+          "text": "To sum up, combining quick digital lookups with dedicated deep reading offers a balanced approach for modern learners."
+        }
+      ]
+    },
+    {
+      "genre": "letter",
+      "genreLabel": "书信/通知",
+      "promptTitle": "A Letter of Recommendation / Study Group Invitation",
+      "promptHint": "说明写信目的、核心信息与期望行动，语气礼貌得体。",
+      "blocks": [
+        {
+          "slot": "开篇明意",
+          "text": "I am writing to invite you to join our weekly study group focused on practical English skills and past-paper training."
+        },
+        {
+          "slot": "核心安排",
+          "text": "We meet every Wednesday evening for about ninety minutes, covering core vocabulary, listening practice, and timed reading drills so everyone can share notes and stay on track."
+        },
+        {
+          "slot": "收尾呼应",
+          "text": "Please let me know if you are available this week, and feel free to bring any questions you want to tackle together. I look forward to your reply."
+        }
+      ]
+    }
+  ]
+}

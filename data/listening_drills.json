@@ -1,0 +1,92 @@
+{
+  "cartridgeId": "cet4_listening_drills",
+  "name": "CET4 听力三大题型套路闯关卡带",
+  "type": "listening",
+  "version": "1.0",
+  "items": [
+    {
+      "id": "list_news_01",
+      "sectionLabel": "新闻听力 · 首句抓主旨",
+      "audioScript": "A new high-speed rail link connecting three coastal cities officially began trial operations this morning, cutting travel time between the regional ports by nearly half. Local officials expect the line to boost both commuter convenience and weekend tourism.",
+      "question": "What is the news report mainly about?",
+      "options": [
+        "The closure of an old coastal highway due to storms.",
+        "The launch of trial runs for a new high-speed rail line.",
+        "A sharp rise in regional port shipping fees.",
+        "A new policy restricting weekend tourism in coastal cities."
+      ],
+      "answerIndex": 1,
+      "trapPattern": "四级新闻第 1 题 80% 考导语首句（began trial operations 对应 launch of trial runs），听到什么核心主语和动作直接锁定。"
+    },
+    {
+      "id": "list_news_02",
+      "sectionLabel": "新闻听力 · 原因与目的",
+      "audioScript": "City museums have announced free evening entry every Friday starting next month. The initiative aims to attract young office workers who rarely have time to visit exhibitions during standard weekday hours.",
+      "question": "Why are city museums offering free Friday evening entry?",
+      "options": [
+        "To celebrate the opening of a new science wing.",
+        "To encourage busy young professionals to visit.",
+        "To reduce daytime crowds on weekends.",
+        "To raise funds through evening cafe sales."
+      ],
+      "answerIndex": 1,
+      "trapPattern": "听到 aims to / in order to / designed to 后紧跟的就是目的题答案，young office workers 同义替换成 young professionals。"
+    },
+    {
+      "id": "list_conv_01",
+      "sectionLabel": "长对话 · 转折后出答案",
+      "audioScript": "Man: I was thinking about signing up for the advanced data visualization workshop this Saturday. Woman: It sounds impressive, but the instructor expects everyone to have prior experience with Python libraries. Why not start with the practical fundamentals lab first?",
+      "question": "What does the woman suggest the man do?",
+      "options": [
+        "Skip all workshops and learn from printed textbooks.",
+        "Begin with the foundational practical lab instead.",
+        "Ask the instructor to cancel Saturday's class.",
+        "Switch his major to graphic design."
+      ],
+      "answerIndex": 1,
+      "trapPattern": "四级长对话高频套路：but 之后以及 Why not...? 句型后面直接给出正确答案（practical fundamentals lab → foundational practical lab）。"
+    },
+    {
+      "id": "list_conv_02",
+      "sectionLabel": "长对话 · 态度与困难",
+      "audioScript": "Woman: How is your team's software testing project coming along? Man: Honestly, writing the automated test cases was smoother than expected, yet syncing everyone's schedules for the final review has turned into our biggest headache.",
+      "question": "What is the man's main difficulty with the project?",
+      "options": [
+        "Installing the automated testing framework.",
+        "Coordinating team members' schedules for the review.",
+        "Writing the final lab report in English.",
+        "Finding enough computers in the campus lab."
+      ],
+      "answerIndex": 1,
+      "trapPattern": "注意 yet / however 转折词和最高级 biggest headache，前面说“写测试很顺利”是经典前置干扰项。"
+    },
+    {
+      "id": "list_pass_01",
+      "sectionLabel": "听力篇章 · 细节同义替换",
+      "audioScript": "Sleep researchers emphasize that keeping a consistent wake-up time matters more than occasionally sleeping late on weekends. Irregular schedules confuse the body's internal clock and leave students feeling sluggish on Monday mornings.",
+      "question": "What do sleep researchers say is most important?",
+      "options": [
+        "Sleeping at least ten hours every Sunday.",
+        "Maintaining a regular wake-up schedule.",
+        "Drinking coffee immediately after waking up.",
+        "Studying late at night before exams."
+      ],
+      "answerIndex": 1,
+      "trapPattern": "听到 emphasize / matters more than 这类强调结构立刻竖起耳朵，consistent wake-up time 同义替换成 regular wake-up schedule。"
+    },
+    {
+      "id": "list_pass_02",
+      "sectionLabel": "听力篇章 · 结尾结论题",
+      "audioScript": "Although urban rooftop gardens cannot replace large-scale rural farms, they lower building cooling costs in summer, absorb rainwater during heavy storms, and give city residents a hands-on connection to nature.",
+      "question": "Which benefit of urban rooftop gardens is mentioned in the passage?",
+      "options": [
+        "They completely replace rural agriculture.",
+        "They help cut summer cooling expenses for buildings.",
+        "They eliminate the need for city drainage pipes.",
+        "They double the resale price of apartment blocks."
+      ],
+      "answerIndex": 1,
+      "trapPattern": "警惕正反混淆：A 选项把 cannot replace 改成了 completely replace；B 选项是 lower cooling costs 的同义改写。"
+    }
+  ]
+}

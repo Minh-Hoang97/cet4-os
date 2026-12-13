@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0B1017" />
+  <title>CET4-OS · 四级掌机特训舱</title>
+  <link rel="stylesheet" href="./css/theme-pixel-dark.css" />
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./assets/icons/apple-touch-icon-180.png" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+</head>
+<body>
+  <div class="os-shell">
+    <!-- 移动端 / iPad 窄屏遮罩 -->
+    <div id="sidebar-backdrop" class="sidebar-backdrop" aria-hidden="true"></div>
+
+    <!-- 左侧复古掌机导航栏 -->
+    <aside id="os-sidebar" class="os-sidebar" aria-label="主导航">
+      <div class="brand-box">
+        <div class="brand-badge mono">SYS v1.0 · OFFLINE PWA</div>
+        <div class="brand-title">CET4-OS</div>
+        <div class="brand-sub">四级掌机特训舱</div>
+      </div>
+
+      <nav class="nav-list">
+        <button class="nav-item" type="button" data-route="dashboard">
+          <span class="nav-icon">⌂</span>
+          <span class="nav-label">总控仪表盘</span>
+          <span class="nav-tag nav-tag--live">LIVE</span>
+        </button>
+        <button class="nav-item" type="button" data-route="vocab">
+          <span class="nav-icon">◈</span>
+          <span class="nav-label">分层词库特训</span>
+          <span class="nav-tag nav-tag--live">LIVE</span>
+        </button>
+        <button class="nav-item" type="button" data-route="listening">
+          <span class="nav-icon">♫</span>
+          <span class="nav-label">听力与精听舱</span>
+          <span class="nav-tag nav-tag--live">LIVE</span>
+        </button>
+        <button class="nav-item" type="button" data-route="reading">
+          <span class="nav-icon">▤</span>
+          <span class="nav-label">阅读解剖室</span>
+          <span class="nav-tag nav-tag--live">LIVE</span>
+        </button>
+        <button class="nav-item" type="button" data-route="grammar">
+          <span class="nav-icon">✂</span>
+          <span class="nav-label">长难句手术台</span>
+          <span class="nav-tag nav-tag--live">LIVE</span>
+        </button>
+        <button class="nav-item" type="button" data-route="writing">
+          <span class="nav-icon">✎</span>
+          <span class="nav-label">写译实战工坊</span>
+          <span class="nav-tag nav-tag--live">LIVE</span>
+        </button>
+        <button class="nav-item" type="button" data-route="mistakes">
+          <span class="nav-icon">⚑</span>
+          <span class="nav-label">错题清剿本</span>
+          <span class="nav-tag nav-tag--live">LIVE</span>
+        </button>
+        <button class="nav-item" type="button" data-route="mock">
+          <span class="nav-icon">⏱</span>
+          <span class="nav-label">全真限时模考</span>
+          <span class="nav-tag nav-tag--live">LIVE</span>
+        </button>
+        <button class="nav-item" type="button" data-route="vault">
+          <span class="nav-icon">⛁</span>
+          <span class="nav-label">卡带与存档仓</span>
+          <span class="nav-tag nav-tag--live">LIVE</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-footer mono">
+        <div id="sidebar-offline-badge" class="offline-pill">● 本地离线引擎就绪</div>
+        <div class="muted" style="font-size:11px; margin-top:6px;">纯原生 JS · 零云端依赖</div>
+      </div>
+    </aside>
+
+    <!-- 右侧主视口 -->
+    <div class="os-main-wrap">
+      <header class="os-topbar">
+        <div class="topbar-left">
+          <button id="btn-menu-toggle" class="pixel-btn pixel-btn--ghost menu-toggle-btn" type="button" aria-label="展开导航">☰ 菜单</button>
+          <span class="mono topbar-status-pill" id="hud-level-pill">LV.1 · 0 XP</span>
+          <span class="mono topbar-status-pill topbar-status-pill--amber" id="hud-score-pill">估分 356 / 425</span>
+        </div>
+        <div class="topbar-right">
+          <span class="mono topbar-status-pill topbar-status-pill--green" id="hud-streak-pill">🔥 今日 0 题</span>
+          <button id="btn-quick-vault" class="pixel-btn pixel-btn--ghost" style="min-height:36px; padding:0 10px; font-size:12px;" type="button">⛁ 存档备份</button>
+        </div>
+      </header>
+
+      <main id="app-view" class="os-main-view" tabindex="-1"></main>
+    </div>
+  </div>
+
+  <!-- 像素伴侣消息浮条 -->
+  <div id="companion-toast" class="companion-toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

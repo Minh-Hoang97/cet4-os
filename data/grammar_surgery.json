@@ -1,0 +1,248 @@
+{
+  "cartridgeId": "cet4_grammar_surgery",
+  "name": "CET4 六大核心语法与长难句手术台卡带",
+  "type": "grammar",
+  "version": "1.0",
+  "items": [
+    {
+      "id": "gram_clauses_01",
+      "category": "clauses",
+      "categoryLabel": "三大从句",
+      "title": "定语/状语/名词性从句：先找主句谓语，再看从句是“补充谁”还是“交代背景”",
+      "rulePoint": "四级长难句常把从句套在主干中间或句尾。看到 what/which/that/although/whether 等引导词，先判断它是充当句子成分（名词性）、贴在名词后面解释它（定语），还是交代时间/让步/条件背景（状语）。",
+      "translation": "尽管早期关于短期记忆的实验表明注意力很快会分散，但近期的脑成像研究揭示，那些能够把新信息与已有知识关联起来的学习者，往往能留住更多内容。",
+      "chunks": [
+        {
+          "text": "Although early experiments on short-term memory suggested",
+          "role": "adverbial",
+          "roleLabel": "让步状语从句",
+          "plainTip": "这是个“虽然……但……”的背景铺垫，先交代早期实验的看法，别把它当成全句核心结论。"
+        },
+        {
+          "text": "that attention fades rapidly,",
+          "role": "noun_clause",
+          "roleLabel": "宾语从句",
+          "plainTip": "紧跟在 suggested 后面，交代“实验具体表明了什么”，合起来就是早期实验的观点。"
+        },
+        {
+          "text": "recent neuroimaging studies",
+          "role": "subject",
+          "roleLabel": "主句主语",
+          "plainTip": "整句话真正的主角来了：近期的脑成像研究。"
+        },
+        {
+          "text": "reveal",
+          "role": "predicate",
+          "roleLabel": "主句谓语",
+          "plainTip": "主句核心动作：“揭示/表明”。主干骨架拼到这儿就是“研究揭示……”。"
+        },
+        {
+          "text": "that learners who connect new facts with prior knowledge",
+          "role": "object",
+          "roleLabel": "宾语从句（含定语从句）",
+          "plainTip": "揭示的具体内容里又嵌了一层 who 引导的定语从句，专门用来说明“哪一类学习者”——就是把新知识和旧经验连起来的人。"
+        },
+        {
+          "text": "tend to retain far more information.",
+          "role": "adverbial",
+          "roleLabel": "谓语延伸/结果",
+          "plainTip": "把前面那群“会关联旧知识的学习者”最终会怎样说清楚：往往能记住得多得多。"
+        }
+      ]
+    },
+    {
+      "id": "gram_nonfinite_02",
+      "category": "nonfinite",
+      "categoryLabel": "非谓语动词",
+      "title": "非谓语动词（doing / done / to do）：一句话里已经有主谓动词，多余的动词就得变身",
+      "rulePoint": "一个完整英语句子通常只有一个作谓语的动词，其他动词出现时要看它和逻辑主语是“主动/正在进行（doing）”、“被动/已经完成（done）”还是“目的/将要发生（to do）”。",
+      "translation": "受低成本传感器普及的推动，许多城市部署了实时空气监测网络，旨在帮助居民更快避开高污染路段。",
+      "chunks": [
+        {
+          "text": "Driven by the wider availability of low-cost sensors,",
+          "role": "adverbial",
+          "roleLabel": "过去分词作状语",
+          "plainTip": "开头是个“被……推动”的背景说明，直接跳过修饰语，先看后面谁在干活。"
+        },
+        {
+          "text": "many cities",
+          "role": "subject",
+          "roleLabel": "主语",
+          "plainTip": "全句主语：“许多城市”。"
+        },
+        {
+          "text": "have deployed",
+          "role": "predicate",
+          "roleLabel": "谓语动词",
+          "plainTip": "主句谓语：“已经部署了”。主干就是“城市部署了……”。"
+        },
+        {
+          "text": "real-time air monitoring networks",
+          "role": "object",
+          "roleLabel": "宾语",
+          "plainTip": "部署的具体东西：“实时空气监测网络”。"
+        },
+        {
+          "text": "to help residents avoid heavily polluted streets more quickly.",
+          "role": "adverbial",
+          "roleLabel": "不定式作目的状语",
+          "plainTip": "to + 动词原形在这里表“目的”，说明装这些监测网络是为了帮居民避开重污染路段。"
+        }
+      ]
+    },
+    {
+      "id": "gram_subjunctive_03",
+      "category": "subjunctive",
+      "categoryLabel": "虚拟语气",
+      "title": "虚拟语气：看到和现实相反的假设或“建议/要求/坚持”类词，时态往往往后退一格",
+      "rulePoint": "四级高频考两点：一是与现在/过去事实相反的假设（if 从句用过去式/had done，主句用 would/could/might + 动词原形或 have done）；二是 suggest / insist / demand / recommend 接 that 从句表“应该……”，常用 (should) + 动词原形。",
+      "translation": "如果大学课程能把更多时间留给动手实践，毕业生在步入职场时就不会感到如此措手不及。",
+      "chunks": [
+        {
+          "text": "If university curricula allocated more time to hands-on practice,",
+          "role": "adverbial",
+          "roleLabel": "虚拟条件状语",
+          "plainTip": "用过去式 allocated 表达一种“如果能做到就好了”的假设情景，言下之意目前课程里动手实践还不够。"
+        },
+        {
+          "text": "graduates",
+          "role": "subject",
+          "roleLabel": "主语",
+          "plainTip": "主句主语：“毕业生们”。"
+        },
+        {
+          "text": "would feel",
+          "role": "predicate",
+          "roleLabel": "虚拟主句谓语",
+          "plainTip": "would + 动词原形表虚拟结果：“就会感到……”，和前面的假设呼应。"
+        },
+        {
+          "text": "far less unprepared",
+          "role": "object",
+          "roleLabel": "表语/状态",
+          "plainTip": "“远没有那么缺乏准备/措手不及”。"
+        },
+        {
+          "text": "when entering the workplace.",
+          "role": "adverbial",
+          "roleLabel": "时间状语",
+          "plainTip": "补充时间背景：“当踏入职场时”。"
+        }
+      ]
+    },
+    {
+      "id": "gram_inversion_04",
+      "category": "inversion",
+      "categoryLabel": "倒装句",
+      "title": "部分倒装：否定词或 only + 状语放句首，把助动词/情态动词提到主语前面",
+      "rulePoint": "看到 Seldom、Rarely、Hardly、Not only、Only when/by/in 等词开头时，别慌，主语和助动词只是调换了位置（像一般疑问句那样），读顺时把它还原成“主语 + 助动词 + 谓语”即可。",
+      "translation": "只有通过持续不断的刻意练习，学习者才能把零散的语法规则转化为稳定的阅读速度。",
+      "chunks": [
+        {
+          "text": "Only through continuous deliberate practice",
+          "role": "adverbial",
+          "roleLabel": "only + 状语前置",
+          "plainTip": "强调条件“只有通过持续刻意练习”被放到了最前面，触发了后面的倒装语序。"
+        },
+        {
+          "text": "can learners",
+          "role": "predicate",
+          "roleLabel": "倒装助动词 + 主语",
+          "plainTip": "把 can 提到 learners 前面了；读的时候顺手还原成“learners can”就特别顺。"
+        },
+        {
+          "text": "turn scattered grammar rules",
+          "role": "predicate",
+          "roleLabel": "核心谓语与宾语",
+          "plainTip": "“把零散的语法规则变成……”——turn A into B 的结构。"
+        },
+        {
+          "text": "into steady reading speed.",
+          "role": "object",
+          "roleLabel": "介词短语作补足语",
+          "plainTip": "最终转化成的状态：“稳定的阅读速度”。"
+        }
+      ]
+    },
+    {
+      "id": "gram_emphasis_05",
+      "category": "emphasis",
+      "categoryLabel": "强调句",
+      "title": "强调句（It is/was ... that/who ...）：去掉 It is/was 和 that/who，剩下一句完整的话",
+      "rulePoint": "判断是不是强调句的试金石：把 It is/was 和 that/who 挡住，如果剩下的词还能拼成一句语法通顺的话，那就是在故意突出被夹在中间的那部分。",
+      "translation": "真正决定长期学习成败的，往往是每天坚持微小行动的习惯，而不是一时兴起的熬夜突击。",
+      "chunks": [
+        {
+          "text": "It is",
+          "role": "predicate",
+          "roleLabel": "强调句框架开头",
+          "plainTip": "强调句的起手式，相当于拿聚光灯打向后面要重点强调的东西。"
+        },
+        {
+          "text": "the habit of sustaining small daily actions,",
+          "role": "subject",
+          "roleLabel": "被强调核心部分",
+          "plainTip": "聚光灯打在这里：“坚持每日微小行动的习惯”——这就是作者想拍在你脑门上的重点。"
+        },
+        {
+          "text": "rather than impulsive all-night cramming,",
+          "role": "adverbial",
+          "roleLabel": "对比排除项",
+          "plainTip": "顺带排除了反面做法：“而不是一时兴起的通宵突击”。"
+        },
+        {
+          "text": "that determines",
+          "role": "predicate",
+          "roleLabel": "强调句连接与谓语",
+          "plainTip": "接上聚光灯里的主语，表示“……才是决定……的关键”。"
+        },
+        {
+          "text": "long-term learning outcomes.",
+          "role": "object",
+          "roleLabel": "宾语",
+          "plainTip": "最终决定的结果：“长期学习成效”。"
+        }
+      ]
+    },
+    {
+      "id": "gram_agreement_06",
+      "category": "agreement",
+      "categoryLabel": "主谓一致",
+      "title": "主谓一致：先揪出真正的中心名词，别被中间插进来的介词短语带偏",
+      "rulePoint": "主语和谓语动词在单复数上要一致。遇到 A along with / as well as / together with B 这种结构，谓语看前面的 A；遇到 neither...nor...、not only...but also...，谓语看就近的那个词。",
+      "translation": "这组针对大三学生的问卷调查结果，以及随附的访谈记录，表明许多同学在求职前最缺的是实战项目经验。",
+      "chunks": [
+        {
+          "text": "The findings of the survey among juniors,",
+          "role": "subject",
+          "roleLabel": "中心主语（复数）",
+          "plainTip": "核心词是复数的 findings（调查结果），不是后面的 survey 或 juniors，所以谓语要用复数形式。"
+        },
+        {
+          "text": "together with the accompanying interview notes,",
+          "role": "adverbial",
+          "roleLabel": "伴随状语（不改变主谓数）",
+          "plainTip": "together with 相当于“连同/顺带”，是补充说明，不影响前面 findings 的复数属性。"
+        },
+        {
+          "text": "indicate",
+          "role": "predicate",
+          "roleLabel": "复数谓语动词",
+          "plainTip": "因为主语核心 findings 是复数，这里用原形 indicate（表明/显示），不加 s。"
+        },
+        {
+          "text": "that practical project experience is what many students lack most",
+          "role": "object",
+          "roleLabel": "宾语从句",
+          "plainTip": "表明的具体结论：许多学生最缺的是实战项目经验。"
+        },
+        {
+          "text": "before job hunting.",
+          "role": "adverbial",
+          "roleLabel": "时间状语",
+          "plainTip": "补充时间场景：“在求职之前”。"
+        }
+      ]
+    }
+  ]
+}

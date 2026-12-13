@@ -1,0 +1,475 @@
+{
+  "cartridgeId": "cet4_reading_bank",
+  "name": "CET4 阅读三大题型解剖卡带",
+  "type": "reading",
+  "version": "1.0",
+  "items": [
+    {
+      "id": "read_banked_01",
+      "module": "reading",
+      "type": "banked",
+      "typeLabel": "选词填空 (15选10)",
+      "title": "Why Short Daily Walks Sharpen Focus",
+      "explanation": "选词填空第一步永远是把空缺按语法结构标出词性（adj./v./n./adv.），把 15 选 1 压缩成 3 选 1，再看上下文搭配与感情色彩。",
+      "passageSegments": [
+        {
+          "text": "Many students believe that sitting at a desk for hours is the most "
+        },
+        {
+          "blank": 1
+        },
+        {
+          "text": " way to prepare for exams. However, cognitive researchers "
+        },
+        {
+          "blank": 2
+        },
+        {
+          "text": " that brief outdoor walks can restore mental energy much faster. When we walk without checking notifications, the brain shifts into a calmer state that helps "
+        },
+        {
+          "blank": 3
+        },
+        {
+          "text": " scattered ideas into coherent memory. Even a fifteen-minute stroll around campus can "
+        },
+        {
+          "blank": 4
+        },
+        {
+          "text": " reduce mental fatigue and improve mood. In one recent university study, participants who took regular walking breaks showed higher "
+        },
+        {
+          "blank": 5
+        },
+        {
+          "text": " during afternoon reading tests than those who scrolled through short videos. Rather than treating movement as a waste of time, learners should view it as a "
+        },
+        {
+          "blank": 6
+        },
+        {
+          "text": " part of study efficiency. Building this simple routine requires no special equipment, only the "
+        },
+        {
+          "blank": 7
+        },
+        {
+          "text": " to step away from screens when concentration drops. Over several weeks, students often notice that their study sessions feel "
+        },
+        {
+          "blank": 8
+        },
+        {
+          "text": " lighter and more sustainable. Ultimately, steady progress comes from balancing focused effort with "
+        },
+        {
+          "blank": 9
+        },
+        {
+          "text": " recovery, allowing attention to "
+        },
+        {
+          "blank": 10
+        },
+        {
+          "text": " naturally before the next challenge."
+        }
+      ],
+      "blanks": [
+        {
+          "index": 1,
+          "expectedPos": "adj.",
+          "answer": "C",
+          "hint": "位于 the most 和名词 way 之间，需填多音节形容词"
+        },
+        {
+          "index": 2,
+          "expectedPos": "v.",
+          "answer": "G",
+          "hint": "主语 researchers 为复数，后接 that 从句，需动词原形"
+        },
+        {
+          "index": 3,
+          "expectedPos": "v.",
+          "answer": "K",
+          "hint": "helps (to) + 动词原形，表“把零散想法整合进记忆”"
+        },
+        {
+          "index": 4,
+          "expectedPos": "adv.",
+          "answer": "B",
+          "hint": "修饰动词 reduce，需副词表“显著地”"
+        },
+        {
+          "index": 5,
+          "expectedPos": "n.",
+          "answer": "E",
+          "hint": "higher + 名词，作 showed 的宾语，表“准确率”"
+        },
+        {
+          "index": 6,
+          "expectedPos": "adj.",
+          "answer": "J",
+          "hint": "冠词 a 和名词 part 之间，需形容词表“实用的/必不可少的”"
+        },
+        {
+          "index": 7,
+          "expectedPos": "n.",
+          "answer": "M",
+          "hint": "定冠词 the 后面接名词，the ___ to do sth."
+        },
+        {
+          "index": 8,
+          "expectedPos": "adv.",
+          "answer": "N",
+          "hint": "修饰比较级 lighter，用副词表“明显地”"
+        },
+        {
+          "index": 9,
+          "expectedPos": "adj.",
+          "answer": "D",
+          "hint": "修饰名词 recovery，表“有意识的/刻意的”"
+        },
+        {
+          "index": 10,
+          "expectedPos": "v.",
+          "answer": "H",
+          "hint": "allowing attention to + 动词原形，表“重新充电/恢复”"
+        }
+      ],
+      "wordBank": [
+        {
+          "code": "A",
+          "word": "abandoned",
+          "pos": "adj.",
+          "meaning": "被遗弃的"
+        },
+        {
+          "code": "B",
+          "word": "significantly",
+          "pos": "adv.",
+          "meaning": "显著地"
+        },
+        {
+          "code": "C",
+          "word": "productive",
+          "pos": "adj.",
+          "meaning": "高效的；多产的"
+        },
+        {
+          "code": "D",
+          "word": "intentional",
+          "pos": "adj.",
+          "meaning": "有意识的；刻意的"
+        },
+        {
+          "code": "E",
+          "word": "accuracy",
+          "pos": "n.",
+          "meaning": "准确率"
+        },
+        {
+          "code": "F",
+          "word": "hesitate",
+          "pos": "v.",
+          "meaning": "犹豫"
+        },
+        {
+          "code": "G",
+          "word": "emphasize",
+          "pos": "v.",
+          "meaning": "强调"
+        },
+        {
+          "code": "H",
+          "word": "recharge",
+          "pos": "v.",
+          "meaning": "重新充电；恢复精力"
+        },
+        {
+          "code": "I",
+          "word": "complaint",
+          "pos": "n.",
+          "meaning": "抱怨"
+        },
+        {
+          "code": "J",
+          "word": "vital",
+          "pos": "adj.",
+          "meaning": "至关重要的"
+        },
+        {
+          "code": "K",
+          "word": "organize",
+          "pos": "v.",
+          "meaning": "整理；组织"
+        },
+        {
+          "code": "L",
+          "word": "barely",
+          "pos": "adv.",
+          "meaning": "几乎不"
+        },
+        {
+          "code": "M",
+          "word": "discipline",
+          "pos": "n.",
+          "meaning": "自律；纪律"
+        },
+        {
+          "code": "N",
+          "word": "noticeably",
+          "pos": "adv.",
+          "meaning": "明显地"
+        },
+        {
+          "code": "O",
+          "word": "revenue",
+          "pos": "n.",
+          "meaning": "财政收入"
+        }
+      ]
+    },
+    {
+      "id": "read_matching_01",
+      "module": "reading",
+      "type": "matching",
+      "typeLabel": "长篇阅读 (段落匹配)",
+      "title": "How Community Libraries Are Reinventing Themselves",
+      "recommendedMinutes": 8,
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "For decades, public libraries were viewed primarily as quiet warehouses for printed books. Yet as smartphones placed encyclopedias in every pocket, many commentators predicted that neighborhood branches would soon fade into irrelevance."
+        },
+        {
+          "label": "B",
+          "text": "Instead of shrinking, forward-looking libraries transformed into free coworking hubs and digital training centers. High-speed Wi-Fi, reservable group rooms, and 3D printers now draw remote workers, job seekers, and university students alike."
+        },
+        {
+          "label": "C",
+          "text": "Another unexpected hit has been the 'library of things.' Rather than lending only novels, branches in dozens of cities allow cardholders to borrow sewing machines, thermal cameras, telescopes, and even baking pans at zero cost."
+        },
+        {
+          "label": "D",
+          "text": "Funding, however, remains a persistent challenge. Local governments frequently tighten municipal budgets during economic slowdowns, forcing librarians to justify every square meter through measurable community engagement metrics."
+        },
+        {
+          "label": "E",
+          "text": "Beyond tools and Wi-Fi, sociologists highlight the library's irreplaceable role as a 'third place' where residents can stay for hours without buying coffee or facing commercial pressure, easing urban loneliness among seniors and newcomers."
+        },
+        {
+          "label": "F",
+          "text": "Looking ahead, librarians argue that human curation matters more than ever in an era of AI-generated clutter. Workshops on verifying online sources and spotting misinformation have quickly become their most heavily attended evening programs."
+        }
+      ],
+      "questions": [
+        {
+          "id": "mq1",
+          "statement": "Some community branches lend practical household equipment and specialized gadgets for free.",
+          "answer": "C",
+          "clueKeywords": [
+            "borrow",
+            "sewing",
+            "telescopes",
+            "things"
+          ],
+          "explanation": "C 段明确提到 'library of things'，持卡人可免费借缝纫机、望远镜、烤盘等实用工具。"
+        },
+        {
+          "id": "mq2",
+          "statement": "Tight local government budgets require libraries to prove their value with clear community participation data.",
+          "answer": "D",
+          "clueKeywords": [
+            "Funding",
+            "budgets",
+            "metrics",
+            "engagement"
+          ],
+          "explanation": "D 段对应市政预算收紧，迫使图书馆用可衡量的社区参与指标来证明价值。"
+        },
+        {
+          "id": "mq3",
+          "statement": "Teaching citizens how to fact-check digital content has grown into one of the most popular library classes.",
+          "answer": "F",
+          "clueKeywords": [
+            "verifying",
+            "misinformation",
+            "Workshops",
+            "attended"
+          ],
+          "explanation": "F 段末句指出核实网源、识别虚假信息的工作坊成了最火爆的晚间课程。"
+        },
+        {
+          "id": "mq4",
+          "statement": "Many observers once assumed mobile technology would make physical neighborhood libraries obsolete.",
+          "answer": "A",
+          "clueKeywords": [
+            "smartphones",
+            "predicted",
+            "irrelevance"
+          ],
+          "explanation": "A 段提到智能手机普及后，不少评论者曾预测社区图书馆将变得无关紧要。"
+        },
+        {
+          "id": "mq5",
+          "statement": "Libraries help combat city isolation by offering welcoming spaces free from commercial spending requirements.",
+          "answer": "E",
+          "clueKeywords": [
+            "third place",
+            "coffee",
+            "commercial",
+            "loneliness"
+          ],
+          "explanation": "E 段指出图书馆作为无需消费的“第三空间”，缓解了老人与新市民的城市孤独感。"
+        }
+      ]
+    },
+    {
+      "id": "read_careful_01",
+      "module": "reading",
+      "type": "careful",
+      "typeLabel": "仔细阅读 (定位与排坑)",
+      "title": "The Illusion of Collecting Study Materials",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "In the age of cheap cloud storage, university students can download gigabytes of lecture slides, curated toolkits, and exam guides in seconds."
+        },
+        {
+          "id": "s2",
+          "text": "Psychologists describe this urge to stockpile learning files as the 'collector's fallacy'—the comforting yet misleading belief that saving a resource equals mastering its content."
+        },
+        {
+          "id": "s3",
+          "text": "When a student bookmarks fifty grammar tutorials, the brain releases a small reward signal similar to finishing an actual study session."
+        },
+        {
+          "id": "s4",
+          "text": "However, follow-up surveys conducted across three campuses found that over seventy percent of downloaded exam folders were never opened a second time."
+        },
+        {
+          "id": "s5",
+          "text": "Worse still, having an oversized library of materials often triggers decision paralysis right before finals, leaving learners unsure where to start."
+        },
+        {
+          "id": "s6",
+          "text": "Effective learners invert this pattern by choosing a single, compact core resource and immediately testing themselves on small batches of problems."
+        },
+        {
+          "id": "s7",
+          "text": "Active recall—forcing the mind to retrieve an answer before peeking at notes—builds far stronger neural pathways than passively highlighting dozens of PDFs."
+        },
+        {
+          "id": "s8",
+          "text": "Educators therefore advise students to set a strict 'one-in, one-completed' rule: finish one focused practice unit before searching for any new guide."
+        }
+      ],
+      "questions": [
+        {
+          "id": "cq1",
+          "question": "What does the 'collector's fallacy' refer to in the passage?",
+          "evidenceSentenceId": "s2",
+          "options": [
+            "The high cost of purchasing cloud storage for exam notes.",
+            "Mistaking the act of saving study materials for actually learning them.",
+            "Refusing to share digital lecture slides with classmates.",
+            "Deleting useful tutorials right before final examinations."
+          ],
+          "answerIndex": 1,
+          "optionTraps": [
+            {
+              "optIndex": 0,
+              "trapType": "正反混淆",
+              "note": "原文 S1 明确说的是 cheap cloud storage（廉价云存储），并非高昂费用。"
+            },
+            {
+              "optIndex": 1,
+              "trapType": "正确选项",
+              "note": "精准同义改写 S2：saving a resource equals mastering its content。"
+            },
+            {
+              "optIndex": 2,
+              "trapType": "无中生有",
+              "note": "原文完全没提过“拒绝与同学分享课件”。"
+            },
+            {
+              "optIndex": 3,
+              "trapType": "偷换概念",
+              "note": "把“囤积不看”偷换成了“考前删除教程”。"
+            }
+          ]
+        },
+        {
+          "id": "cq2",
+          "question": "What negative consequence can an oversized collection of study files cause before exams?",
+          "evidenceSentenceId": "s5",
+          "options": [
+            "It slows down campus Wi-Fi networks during exam week.",
+            "It guarantees that students will fail every theoretical course.",
+            "It makes students hesitate and struggle to decide where to begin.",
+            "It prevents professors from updating their lecture slides."
+          ],
+          "answerIndex": 2,
+          "optionTraps": [
+            {
+              "optIndex": 0,
+              "trapType": "无中生有",
+              "note": "原文未提及校园网速变慢。"
+            },
+            {
+              "optIndex": 1,
+              "trapType": "过度推断",
+              "note": "guarantees... fail every course 说法过于绝对，原文无此结论。"
+            },
+            {
+              "optIndex": 2,
+              "trapType": "正确选项",
+              "note": "同义对应 S5 的 triggers decision paralysis... unsure where to start。"
+            },
+            {
+              "optIndex": 3,
+              "trapType": "偷换概念",
+              "note": "把学生难以启动偷换成了教授无法更新课件。"
+            }
+          ]
+        },
+        {
+          "id": "cq3",
+          "question": "Why do educators recommend active recall over passively highlighting PDFs?",
+          "evidenceSentenceId": "s7",
+          "options": [
+            "Because retrieving answers from memory reinforces learning pathways more effectively.",
+            "Because digital highlighters are banned in university libraries.",
+            "Because reading PDFs requires expensive paid software.",
+            "Because students enjoy taking exams more than reading notes."
+          ],
+          "answerIndex": 0,
+          "optionTraps": [
+            {
+              "optIndex": 0,
+              "trapType": "正确选项",
+              "note": "对应 S7：forcing the mind to retrieve an answer... builds far stronger neural pathways。"
+            },
+            {
+              "optIndex": 1,
+              "trapType": "无中生有",
+              "note": "原文从未说图书馆禁用电子荧光笔。"
+            },
+            {
+              "optIndex": 2,
+              "trapType": "无中生有",
+              "note": "未提付费阅读软件。"
+            },
+            {
+              "optIndex": 3,
+              "trapType": "偷换概念",
+              "note": "对比维度是记忆强化效果，而不是“喜不喜欢考试”。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

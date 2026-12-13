@@ -1,0 +1,120 @@
+{
+  "cartridgeId": "cet4_vocab_synonyms",
+  "name": "CET4 阅读/听力高频同义替换库",
+  "type": "synonyms",
+  "version": "1.0",
+  "items": [
+    {
+      "id": "syn_01",
+      "base": "important",
+      "advanced": "crucial / vital / indispensable",
+      "meaning": "至关重要的",
+      "tip": "阅读主旨题与作文高分替换第一梯队"
+    },
+    {
+      "id": "syn_02",
+      "base": "solve",
+      "advanced": "tackle / address / resolve",
+      "meaning": "解决；处理",
+      "tip": "tackle a problem / address an issue 四级真题高频搭配"
+    },
+    {
+      "id": "syn_03",
+      "base": "increase",
+      "advanced": "boost / expand / surge",
+      "meaning": "增长；促进",
+      "tip": "听力新闻与图表作文极常出现"
+    },
+    {
+      "id": "syn_04",
+      "base": "reduce",
+      "advanced": "ease / curb / cut down on",
+      "meaning": "减轻；抑制",
+      "tip": "ease burdens（减轻负担）汉译英必背"
+    },
+    {
+      "id": "syn_05",
+      "base": "show",
+      "advanced": "reveal / indicate / demonstrate",
+      "meaning": "揭示；表明",
+      "tip": "科研类仔细阅读首段常见引出研究结论"
+    },
+    {
+      "id": "syn_06",
+      "base": "use",
+      "advanced": "utilize / adopt / employ",
+      "meaning": "采用；利用",
+      "tip": "employ 在阅读里常考“采用某种方法”，别只认“雇佣”"
+    },
+    {
+      "id": "syn_07",
+      "base": "change",
+      "advanced": "shift / transform / alter",
+      "meaning": "转变；改变",
+      "tip": "shift 可作名词也可作动词"
+    },
+    {
+      "id": "syn_08",
+      "base": "cause",
+      "advanced": "trigger / stem from / give rise to",
+      "meaning": "引发 / 源于",
+      "tip": "注意方向：trigger 是引发，stem from 是源于"
+    },
+    {
+      "id": "syn_09",
+      "base": "keep",
+      "advanced": "sustain / maintain / preserve",
+      "meaning": "维持；保留",
+      "tip": "preserve 常用于保护文化/生态"
+    },
+    {
+      "id": "syn_10",
+      "base": "common",
+      "advanced": "widespread / prevalent / ubiquitous",
+      "meaning": "普遍的；常见的",
+      "tip": "段落匹配题高频同义改写"
+    },
+    {
+      "id": "syn_11",
+      "base": "enough",
+      "advanced": "adequate / sufficient",
+      "meaning": "充足的；足够的",
+      "tip": "否定形式 inadequate 经常在干扰项里反着考"
+    },
+    {
+      "id": "syn_12",
+      "base": "hard",
+      "advanced": "demanding / challenging / tough",
+      "meaning": "要求高的；有挑战的",
+      "tip": "a demanding job 表示“要求很高的工作”"
+    },
+    {
+      "id": "syn_13",
+      "base": "help",
+      "advanced": "facilitate / foster / contribute to",
+      "meaning": "促进；有助于",
+      "tip": "作文与翻译提分神词"
+    },
+    {
+      "id": "syn_14",
+      "base": "get",
+      "advanced": "acquire / obtain / attain",
+      "meaning": "获得；掌握",
+      "tip": "acquire skills（习得技能）"
+    },
+    {
+      "id": "syn_15",
+      "base": "harm",
+      "advanced": "undermine / impair / threaten",
+      "meaning": "削弱；损害",
+      "tip": "undermine confidence / health 仔细阅读常考"
+    },
+    {
+      "id": "syn_16",
+      "base": "clear",
+      "advanced": "evident / apparent / tangible",
+      "meaning": "明显的；切实的",
+      "tip": "tangible benefits（实实在在的好处）"
+    }
+  ]
+}
